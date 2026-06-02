@@ -16,6 +16,7 @@
 - [Open Source Hardware](#open-source-hardware)
 - [Videos](#videos)
 - [Learning Material](#learning-material)
+- [Jobs & Career](#jobs--career)
 
 
 ## Official Resources
@@ -219,6 +220,12 @@
 - [Tutorial for Beginners](https://github.com/maksimdrachov/zephyr-rtos-tutorial)
 - [Nordic Developer Academy](https://www.nordicsemi.com/Support/Nordic-Developer-Academy)
 - [Ultimate Embedded Firmware DevOps Infrastructure](https://www.udemy.com/course/ultimate-embedded-firmware-devops-infrastructure/)
+
+
+## Jobs & Career
+
+- [embedded.jobs/zephyr-jobs](https://embedded.jobs/zephyr-jobs) - Curated job board for Zephyr RTOS positions across automotive, aerospace, and semiconductor industries. Includes salary insights and job-alert subscriptions.
+- [zephyrproject.org/careers](https://www.zephyrproject.org/careers/) - Official job board listing open roles at Zephyr member companies.
 
 
 ## Contribute
