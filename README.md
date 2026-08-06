@@ -179,6 +179,7 @@
 - [libjaylink](https://github.com/zephyrproject-rtos/libjaylink) - libjaylink is a shared library written in C to access SEGGER J-Link and compatible devices.
 - [jlink-zephyr](https://github.com/zephyrproject-rtos/jlink-zephyr) - Zephyr RTOS plugin for JlinkGDBserver.
 - Twister
+- [EmbedEval](https://github.com/Ecro/embedeval) - Benchmark for LLM-generated firmware, evaluated through static checks, compilation, runtime execution and mutation testing.
 
 ### Simulation
 
