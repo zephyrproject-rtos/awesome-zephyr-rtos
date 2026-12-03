@@ -79,6 +79,7 @@
 - [send-my-sensor](https://github.com/koenvervloesem/send-my-sensor) - Upload sensor data from a device without internet connection by (ab)using Apple's Find My network.
 - [thingset-zephyr-sdk](https://github.com/ThingSet/thingset-zephyr-sdk) - A software development kit (SDK) based on Zephyr RTOS to integrate communication interfaces using the ThingSet protocol into an application with minimum effort. See https://thingset.io/.
 - [zephyrus](https://github.com/mustafaabdullahk/zephyrus) - A lightweight C library for exposing Prometheus metrics in Zephyr applications.
+- [Pinscope](https://github.com/pinscope-dev/pinscope-zephyr) - Remote access to the device's web server, logs, fatal error reports and MCUboot updates over one outbound connection without TLS, in about 8.6 KB of RAM.
 
 ### Languages & Runtimes
 
