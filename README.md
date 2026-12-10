@@ -179,6 +179,7 @@
 - [libjaylink](https://github.com/zephyrproject-rtos/libjaylink) - libjaylink is a shared library written in C to access SEGGER J-Link and compatible devices.
 - [jlink-zephyr](https://github.com/zephyrproject-rtos/jlink-zephyr) - Zephyr RTOS plugin for JlinkGDBserver.
 - Twister
+- [hil-attest](https://github.com/jay28panchal/hil-attest) - Records which firmware image passed a Twister or pytest hardware test run as a verifiable in-toto Test Result.
 
 ### Simulation
 
